@@ -8,6 +8,7 @@ export function PlatformTabs() {
   const p = platforms.find((x) => x.key === active);
   return (
     <div className="card overflow-hidden">
+      {platforms.length > 1 && (
       <div className="flex overflow-x-auto border-b border-line/70 [scrollbar-width:none]" role="tablist" aria-label="AI platform">
         {platforms.map((x) => (
           <button
@@ -27,7 +28,8 @@ export function PlatformTabs() {
           </button>
         ))}
       </div>
-      <ol id="platform-panel" role="tabpanel" aria-labelledby={`tab-${active}`} className="space-y-3 p-5">
+      )}
+      <ol id="platform-panel" role={platforms.length > 1 ? 'tabpanel' : undefined} aria-labelledby={platforms.length > 1 ? `tab-${active}` : undefined} aria-label={platforms.length > 1 ? undefined : p.title} className="space-y-3 p-5">
         {p.steps.map((s, i) => (
           <li key={s} className="flex gap-3 text-sm leading-relaxed">
             <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-navy text-xs font-bold text-white">{i + 1}</span>
@@ -65,7 +67,7 @@ export function AgentTest({ agent }) {
         title={agent ? `${agent.title} test` : 'Agent test'}
         template={tpl}
         fields={agent ? [] : scenarioField}
-        note="Send this inside the agent you installed, not in a fresh chat."
+        note="Send this inside the UnifiedAI Project you set up, not in a new chat outside it."
       />
 
       {agent && (

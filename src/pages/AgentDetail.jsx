@@ -24,12 +24,12 @@ export default function AgentDetail() {
       <div className="container-page space-y-14 py-10">
         <section>
           <SectionTitle eyebrow="Step 1" title="Make it yours">
-            Add your job title and organization, adjust anything else that does not fit, then copy it into your AI tool’s instructions field.
+            Add your job title and organization, adjust anything else that does not fit, then copy it into your UnifiedAI Project instructions.
           </SectionTitle>
           <PromptBuilder key={a.id} id={`agent:${a.id}`} kind="agent" title={a.title} template={a.systemPrompt} fields={a.fields} />
         </section>
         <section>
-          <SectionTitle eyebrow="Step 2" title="Install it" />
+          <SectionTitle eyebrow="Step 2" title="Install it in UnifiedAI" />
           <PlatformTabs />
         </section>
         <section>

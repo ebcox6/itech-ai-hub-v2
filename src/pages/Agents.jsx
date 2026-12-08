@@ -7,7 +7,7 @@ import { NumberedSteps, UseCase } from '../components/usecase';
 
 const STEPS = [
   { id: 'start', n: 1, title: 'Write it', body: 'Start from the Universal Starter or a ready-made role agent.' },
-  { id: 'install', n: 2, title: 'Install it', body: 'Paste it into UnifiedAI or the AI tool your team uses.' },
+  { id: 'install', n: 2, title: 'Install it', body: 'Paste it into a UnifiedAI Project.' },
   { id: 'test', n: 3, title: 'Test it', body: 'Run the three-phase test before real work.' },
   { id: 'improve', n: 4, title: 'Improve it', body: 'Patch the gaps, add files, and share it.' },
 ];
@@ -58,8 +58,8 @@ export default function Agents() {
         </section>
 
         <section id="install" className="scroll-mt-32">
-          <SectionTitle eyebrow="Step 2" title="Install it on your platform">
-            Copy your instructions, then follow the steps for the tool your team uses.
+          <SectionTitle eyebrow="Step 2" title="Install it in UnifiedAI">
+            Copy your instructions, then follow these steps in UnifiedAI.
           </SectionTitle>
           <PlatformTabs />
         </section>

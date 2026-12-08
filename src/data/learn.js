@@ -137,7 +137,7 @@ PHASE 3: Apply all of that to my task: a hybrid work policy for a 60-person orga
     useWhen: 'You are not sure where to start, or the task needs a specialist you do not have on hand.',
     partsTitle: 'How it works',
     parts: [
-      { key: 'Install', desc: 'Copy the master prompt and paste it into a new chat.' },
+      { key: 'Install', desc: 'Copy the master prompt and paste it into a new UnifiedAI chat.' },
       { key: 'Clarify', desc: 'Professor Synapse asks clarifying questions one at a time.' },
       { key: 'Summon', desc: 'Once your goal is clear, it creates a specialized expert agent.' },
       { key: 'Work', desc: 'Collaborate with the agent until your goal is accomplished.' },
@@ -153,7 +153,7 @@ PHASE 3: Apply all of that to my task: a hybrid work policy for a 60-person orga
       title: 'Pro tip',
       body: 'After installing the master prompt, type /start and let Professor Synapse guide you from the very beginning.',
     },
-    sheet: `1. Paste the master prompt into a new chat.
+    sheet: `1. Paste the master prompt into a new UnifiedAI chat.
 2. Type /start and answer its questions.
 3. Confirm the goal. It summons an expert.
 4. Work with the expert. Use /save to check progress.`,
@@ -236,7 +236,7 @@ FORMAT: Organize the prompt using "C.R.A.F.T.", where each letter is a section:
 - Format: The structure of the output: essay, table, list, and so on.
 - Target Audience: Who will use the output, including their background, reading level, and preferences.
 
-TARGET AUDIENCE: The prompt will be used with a modern AI assistant such as UnifiedAI, ChatGPT, Claude, Gemini, or Copilot.`;
+TARGET AUDIENCE: The prompt will be used in UnifiedAI.`;
 
 export const selfCheckPrompt = `Review what you just produced. Identify:
 

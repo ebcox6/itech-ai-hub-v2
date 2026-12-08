@@ -36,7 +36,7 @@ FORMAT:
     },
     steps: [
       { title: 'Fill in the builder', body: 'Five details, about two minutes. The result is a full set of instructions.' },
-      { title: 'Install it', body: 'She pastes the instructions into a Claude Project called "Ops Assistant". Copilot or a Custom GPT works the same way.' },
+      { title: 'Install it', body: 'She creates a UnifiedAI Project called "Ops Assistant" and pastes the instructions into the Project instructions.' },
       { title: 'Test it', body: 'She runs the three-phase test. It asks one clarifying question and flags that it does not know her meeting schedule.' },
       { title: 'Improve it', body: 'She adds a line listing her recurring meetings and uploads last month’s recap as a sample. The next test passes 5 of 5.' },
     ],
@@ -45,47 +45,14 @@ FORMAT:
 
 export const platforms = [
   {
-    key: 'chatgpt',
-    title: 'ChatGPT Custom GPT',
+    key: 'unifiedai',
+    title: 'UnifiedAI Project',
     steps: [
-      'Go to chatgpt.com → Explore GPTs → Create',
-      'Click "Configure"',
-      'Paste your completed prompt into the Instructions field',
-      'Name your GPT (e.g. "My Writing Assistant")',
-      'Set sharing to "Only me" → Save',
-    ],
-  },
-  {
-    key: 'claude',
-    title: 'Claude Project',
-    steps: [
-      'Go to claude.ai → Projects → New Project',
-      'Name your project (e.g. "Ops Assistant")',
-      'Click "Set project instructions"',
-      'Paste your completed prompt → Save',
-      'Every conversation in this project starts with your context loaded',
-    ],
-  },
-  {
-    key: 'copilot',
-    title: 'Microsoft Copilot Agent',
-    steps: [
-      'Go to copilot.microsoft.com',
-      'Click "Copilot agents" → "New agent"',
-      'Describe your role in plain language',
-      'Paste your prompt into the Instructions field',
-      'Save and pin to your Teams sidebar',
-    ],
-  },
-  {
-    key: 'gemini',
-    title: 'Gemini Gem',
-    steps: [
-      'Go to gemini.google.com',
-      'Click "Gems" in the left sidebar → "New Gem"',
-      'Name your Gem',
-      'Paste your completed prompt into the Instructions',
-      'Save. Your Gem is ready in one click',
+      'Open UnifiedAI and create a new Project',
+      'Name it for the job it does (e.g. "Ops Assistant")',
+      'Paste your completed instructions into the Project instructions',
+      'Optional: add a Knowledge Vault with templates, samples, or reference documents',
+      'Save. Every chat in this Project starts with your context loaded',
     ],
   },
 ];
@@ -212,7 +179,7 @@ export const agentTest = {
   refine: [
     { title: 'Find the gap', body: 'Whatever your agent names as missing in Phase 3, write it down. That is your refinement target.' },
     { title: 'Patch the instructions', body: 'Add the missing context to the CONTEXT or BEHAVIOR section. If it guessed your audience or schedule, state it explicitly.' },
-    { title: 'Add a knowledge file', body: 'If it asked for a template, sample output, or reference document, upload that file to your Claude Project or Custom GPT.' },
+    { title: 'Add a knowledge file', body: 'If it asked for a template, sample output, or reference document, add that file to your UnifiedAI Project’s Knowledge Vault.' },
     { title: 'Test again', body: 'Run the same Phase 2 scenario. A well-refined agent should pass 4 of 5 criteria within 3 rounds.' },
   ],
 };
@@ -239,7 +206,7 @@ ${agentTest.phase3}`;
 export const goingFurther = [
   {
     title: 'Add files and documents',
-    body: 'Upload process documents, style guides, or reference material. Claude Projects and Custom GPTs both support files, so your agent can work from real documents instead of general knowledge.',
+    body: 'Upload process documents, style guides, or reference material. Add them to a Knowledge Vault in your UnifiedAI Project, so your agent works from real documents instead of general knowledge.',
     bestFor: 'Style guides, process documents, templates, and sample outputs.',
   },
   {
@@ -250,7 +217,7 @@ export const goingFurther = [
   },
   {
     title: 'Share it with your team',
-    body: 'Give everyone the same starting point. In ChatGPT, share by link or publish to your workspace. In Claude, share the Project. In Copilot, publish the agent to your Teams channel.',
+    body: 'Give everyone the same starting point. Share your UnifiedAI Project with your team so everyone works from the same instructions and files.',
     bestFor: 'Teams that want consistent output and a shared starting point.',
   },
 ];

@@ -1,6 +1,6 @@
 # i-Tech Academy AI Hub (v2)
 
-A training hub for working smarter with AI. People learn five prompting frameworks, fill in proven prompts, send them straight to ChatGPT, Claude, Gemini, or Copilot, and build AI agents that already know their job. Written to work in any industry.
+A training hub for working smarter with AI. People learn five prompting frameworks, fill in proven prompts, copy them straight into UnifiedAI, and build AI agents that already know their job. Written to work in any industry.
 
 This is a redesign of [itech-ai-hub](https://github.com/ebcox6/itech-ai-hub) with a new structure, content model, and navigation.
 
